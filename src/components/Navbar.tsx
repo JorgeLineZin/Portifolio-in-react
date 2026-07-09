@@ -13,36 +13,30 @@ import { SocialMenu } from "@/components/SocialMenu"
 
 export function Navbar() {
   return (
-    <NavigationMenu>
-      <NavigationMenuList>
-        <NavigationMenuItem>
-          <NavigationMenuLink>
-            <Link to="/">
-              <Home />
-            </Link>
-          </NavigationMenuLink>
-        </NavigationMenuItem>
-        <NavigationMenuItem></NavigationMenuItem>
-        <NavigationMenuItem>
-          <NavigationMenuTrigger>
-            <IconBook />
-          </NavigationMenuTrigger>
-          <NavigationMenuContent>
+    <div className="px-4 py-0.5">
+      <NavigationMenu>
+        <NavigationMenuList>
+          <NavigationMenuItem>
             <NavigationMenuLink>
-              <Link to="/about">Sobre</Link>
+              <Link to="/">
+                <Home />
+              </Link>
             </NavigationMenuLink>
-            <SocialMenu title="Contatos" variant="link" />
-          </NavigationMenuContent>
-        </NavigationMenuItem>
-      </NavigationMenuList>
-    </NavigationMenu>
-
-    //   <ul>
-    //     <Link to="/">Home</Link>
-    //   </ul>
-    //   <ul>
-    //     <Link to="/about">Sobre</Link>
-    //   </ul>
-    // </nav>
+          </NavigationMenuItem>
+          <NavigationMenuItem></NavigationMenuItem>
+          <NavigationMenuItem>
+            <NavigationMenuTrigger>
+              <IconBook />
+            </NavigationMenuTrigger>
+            <NavigationMenuContent>
+              <NavigationMenuLink>
+                <Link to="/about">Sobre</Link>
+              </NavigationMenuLink>
+              <SocialMenu title="Contatos" variant="link" />
+            </NavigationMenuContent>
+          </NavigationMenuItem>
+        </NavigationMenuList>
+      </NavigationMenu>
+    </div>
   )
 }

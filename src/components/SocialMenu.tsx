@@ -28,9 +28,11 @@ interface SocialMenuProps extends ButtonProps {
 }
 
 export function SocialMenu(props: SocialMenuProps) {
+  const { title, ...buttonProps } = props
+
   return (
     <Sheet>
-      <SheetTrigger render={<Button {...props} />}>{props.title}</SheetTrigger>
+      <SheetTrigger render={<Button {...buttonProps} />}>{title}</SheetTrigger>
       <SheetContent side="bottom">
         <SheetHeader>
           <SheetTitle>Meus Contatos</SheetTitle>
