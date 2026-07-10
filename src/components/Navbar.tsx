@@ -7,7 +7,7 @@ import {
   NavigationMenuList,
   NavigationMenuTrigger,
 } from "@/components/ui/navigation-menu"
-import { Home } from "lucide-react"
+import { Menu } from "lucide-react"
 import { IconBook } from "@tabler/icons-react"
 import { SocialMenu } from "@/components/SocialMenu"
 
@@ -17,22 +17,27 @@ export function Navbar() {
       <NavigationMenu>
         <NavigationMenuList>
           <NavigationMenuItem>
-            <NavigationMenuLink>
-              <Link to="/">
-                <Home />
-              </Link>
-            </NavigationMenuLink>
+            <NavigationMenuTrigger>
+              <Menu />
+              Menu
+            </NavigationMenuTrigger>
+            <NavigationMenuContent>
+              <NavigationMenuLink>Opções</NavigationMenuLink>
+              <SocialMenu title="Contatos" variant="default" />
+            </NavigationMenuContent>
           </NavigationMenuItem>
-          <NavigationMenuItem></NavigationMenuItem>
           <NavigationMenuItem>
             <NavigationMenuTrigger>
               <IconBook />
+              Pages
             </NavigationMenuTrigger>
             <NavigationMenuContent>
               <NavigationMenuLink>
+                <Link to="/">Inicio</Link>
+              </NavigationMenuLink>
+              <NavigationMenuLink>
                 <Link to="/about">Sobre</Link>
               </NavigationMenuLink>
-              <SocialMenu title="Contatos" variant="link" />
             </NavigationMenuContent>
           </NavigationMenuItem>
         </NavigationMenuList>

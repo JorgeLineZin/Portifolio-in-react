@@ -1,5 +1,6 @@
 // import { Button } from "@/components/ui/button"
-import { SocialMenu } from "@/components/SocialMenu"
+// import { SocialMenu } from "@/components/SocialMenu"
+import { Separator } from "@/components/ui/separator"
 import { SocialCarousel } from "@/components/SocialCarousel"
 import avatar from "@/assets/avatar.png"
 
@@ -42,14 +43,16 @@ export function Home() {
             <p className="max-w-lg text-base leading-relaxed text-muted-foreground">
               Estou constantemente aprendendo e evoluindo meus conhecimentos na
               area da TI. Meu objetivo é sempre aprender mais e mais
+              <Separator orientation="horizontal" className="mt-5" />
             </p>
 
             <div className="flex flex-wrap items-center gap-3 pt-2">
-              <SocialMenu
-                title="Ver redes sociais"
+              {/* <SocialMenu
+                title="Entre em contato"
                 variant="outline"
                 className="rounded-full border-primary/20 bg-background/80 px-5 shadow-sm backdrop-blur hover:bg-primary/5"
-              />
+              /> */}
+              <SocialCarousel />
             </div>
           </div>
 
@@ -71,10 +74,6 @@ export function Home() {
                 </div>
               </div>
             </div>
-          </div>
-
-          <div>
-            <SocialCarousel />
           </div>
         </div>
       </div>
